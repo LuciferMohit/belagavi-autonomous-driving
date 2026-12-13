@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Khade Bazar Pilot Drive",
+  "Description": "Point-to-point route planning and assisted driving in the Khade Bazar Play in Editor pilot.",
+  "Category": "Project",
+  "EnabledByDefault": true,
+  "CanContainContent": true
+}

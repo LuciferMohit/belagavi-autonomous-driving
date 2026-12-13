@@ -1,0 +1,23 @@
+{
+  "arrived": 1536,
+  "crash": 0,
+  "red": 0,
+  "passed": 48,
+  "started_pass": 48,
+  "avoided": 1075,
+  "hole_hit": 44,
+  "mitigated": 18,
+  "stops": 299,
+  "unsafe": 0,
+  "timed_out": 0,
+  "stalled": 0,
+  "overspeed": 0,
+  "update": 440,
+  "runs": 1536,
+  "peak_kmh": 36.0,
+  "interventions": 1,
+  "free_slow_ratio": 0.257068890159029,
+  "issues": {
+    "Khade Bazar West to Darbar Galli": 1
+  }
+}

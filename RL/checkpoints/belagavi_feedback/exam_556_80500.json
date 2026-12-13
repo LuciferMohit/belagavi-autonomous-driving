@@ -1,0 +1,21 @@
+{
+  "arrived": 1536,
+  "crash": 0,
+  "red": 0,
+  "passed": 33,
+  "started_pass": 33,
+  "avoided": 1094,
+  "hole_hit": 13,
+  "mitigated": 13,
+  "stops": 341,
+  "unsafe": 0,
+  "timed_out": 0,
+  "stalled": 0,
+  "overspeed": 0,
+  "update": 556,
+  "runs": 1536,
+  "peak_kmh": 36.0,
+  "interventions": 0,
+  "free_slow_ratio": 0.2574997474832497,
+  "issues": {}
+}

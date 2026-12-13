@@ -1,0 +1,27 @@
+{
+  "arrived": 6144,
+  "crash": 0,
+  "red": 0,
+  "passed": 136,
+  "started_pass": 136,
+  "avoided": 4418,
+  "hole_hit": 74,
+  "mitigated": 74,
+  "stops": 1394,
+  "unsafe": 0,
+  "timed_out": 0,
+  "stalled": 0,
+  "overspeed": 0,
+  "checkpoint": "best",
+  "update": 556,
+  "runs": 6144,
+  "peak_kmh": 36.0,
+  "interventions": 9,
+  "free_slow_ratio": 0.26370234061946446,
+  "issues": {
+    "Khade Bazar West to Bhendi Bazar": 1,
+    "Belagavi circuit": 5,
+    "Khade Bazar West to Khade Bazar East": 1,
+    "Khade Bazar East to Darbar Galli": 2
+  }
+}

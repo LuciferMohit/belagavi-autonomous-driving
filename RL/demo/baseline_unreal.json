@@ -1,0 +1,26 @@
+{
+  "route": "Belagavi Central City Training Loop",
+  "route_m": 1274.03201,
+  "route_sha256": "c27dbc4d19350dc0b3577edcdaa0acaaa162c137ffe8dd032ae61e952f4fa2f0",
+  "checkpoint": "D:\\UE Projects\\Driver\\RL\\demo\\belagavi_demo_policy.pt",
+  "checkpoint_sha256": "8b36e4879d1a12893ccc82390e9e22e1268b3e828b4de6be3b6317f8e9258d1a",
+  "mode": "socket",
+  "demo_speed_governor": true,
+  "requested_episodes": 1,
+  "episodes": [
+    {
+      "outcome": "lap complete",
+      "steps": 2269,
+      "distance_m": 1274.34,
+      "elapsed_s": 197.47,
+      "mean_abs_offset_m": 0.803,
+      "max_abs_offset_m": 2.178,
+      "peak_kmh": 39.34,
+      "lane_departures": 0,
+      "collisions": null,
+      "reward": 11592.36
+    }
+  ],
+  "laps_completed": 1,
+  "mean_episode_abs_offset_m": 0.803
+}
